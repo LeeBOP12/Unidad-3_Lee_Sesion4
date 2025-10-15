@@ -1,0 +1,33 @@
+.minimal-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+.minimal-table th,
+.minimal-table td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.minimal-table th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+  color: #333;
+}
+
+.minimal-table tbody tr:hover {
+  background-color: #f5f5f5;
+}
+
+.minimal-table a {
+  color: #0d6efd;
+  text-decoration: none;
+}
+
+.minimal-table a:hover {
+  text-decoration: underline;
+}

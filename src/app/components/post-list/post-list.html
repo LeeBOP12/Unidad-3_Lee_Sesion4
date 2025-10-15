@@ -1,0 +1,21 @@
+<h2>Publicaciones</h2>
+<table class="minimal-table">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Usuario ID</th>
+      <th>Título</th>
+      <th>Contenido</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (post of posts$ | async; track post.id) {
+      <tr>
+        <td>{{ post.id }}</td>
+        <td>{{ post.userId }}</td>
+        <td>{{ post.title }}</td>
+        <td>{{ post.body }}</td>
+      </tr>
+    }
+  </tbody>
+</table>
